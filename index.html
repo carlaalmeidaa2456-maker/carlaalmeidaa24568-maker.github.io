@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+ <html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quem és tu?</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..
+800&display=swap" rel="stylesheet">
+<link
+href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=EB+Garamo
+nd:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="Página1.css">
+</head>
+
+<body>
+
+<div class="texto espelho">
+<h1>Aqui, todos somos um pouco loucos</h1>
+<blockquote> "— Quem és tu? — Perguntou Absalem, com o charuto ainda entre suas
+patas pequenas. Uma fumaça arroxeada, esverdeada e azulada pairava sobre suas
+cabeças. Alice não hesitou em responder. Já começara a se acostumar com as estranhas
+maravilhas daquele lugar.
+</blockquote>
+
+<blockquote>
+— Eu? Eu já nem sei, senhor. Mudei tantas vezes desde hoje de manhã."
+</blockquote>
+<p>Há algo bem a sua frente, misterioso e dificil de prever. Aqui, o impossível se torna
+real, a imaginação vira história. Mas não se engane: quando menos esperar, o divertimento
+virará espelho. Verás aqui seu reflexo — talvez gostes do que vês, talvez não.</p>
+<p>Neste lugar, nem tudo busca ter sentido; apenas quer existir. Durante seu passeio,
+siga o conselho: Assim como chapéus se deixam voar, permita-se somente sentir, nem que
+seja uma única vez.</p>
+<p>E quem sabe, no fim de tudo, conseguirás me responder: Quem és tu, afinal?</p>
+</div>
+
+<div class=transicao>
+<div class="texto toca">
+<h2>Não tenha medo de pisar e cair</h2>
+<p>Seguir em frente é uma opção, desistir também. A toca do coelho pode te levar para
+um lugar mágico ou trágico. Tens coragem para pisar?</p>
+
+<div class="botao">
+<a href="recuar.html" id="botaoRecuar">Recuar</a>
+</div>
+
+<!-- Botão que ativa a queda -->
+<button onclick="iniciarQueda()">Dar um passo à frente</button>
+</div>
+
+<div id="efeitoQueda">
+<img src="gifqueda.gif" alt="Alice caindo">
+</div>
+
+<script>
+function iniciarQueda() {
+
+document.getElementById("efeitoQueda").style.display = "flex";
+
+setTimeout(function() {
+window.location.href = "Página2.html";
+}, 3250); // 3250 milissegundos = 3,25 segundos
+}
+</script>
+
+
+</body>

@@ -1,0 +1,135 @@
+body {
+font-family: "EB Garamond";
+font-optical-sizing: auto;
+font-weight: 500;
+font-style: normal;
+font-size: 31px;
+text-shadow: 2px 3px 3px #000000;
+text-align: center;
+background-color: white;
+color: white;
+background-image: url('fundopagina2.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+h1 {
+font-family: "Cinzel", serif;
+font-optical-sizing: auto;
+font-weight: 600;
+font-style: normal;
+font-size: 40px;
+}
+
+h3 {
+font-family: "Cinzel", serif;
+font-optical-sizing: auto;
+font-weight: 575;
+font-style: normal;
+}
+
+/* Introdução */
+.introducao {
+margin: 20px;
+}
+
+
+.topicos {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+padding: 20px;
+}
+
+.topico {
+width: 420px;
+gap: 20px;
+padding: 15px;
+border-radius: 30px;
+text-align: center;
+box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.7);
+font-size: 28px;
+}
+
+#topico1 {background-image: url('texturavermelha.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;}
+
+#topico2 {background-image: url('gifhistoria.gif');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;}
+
+#topico3 {
+background-image: url('fundoderelogio.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+#titulo3 {
+  display: inline-block;
+  animation: subirDescer 2s ease-in-out infinite;
+}
+
+@keyframes subirDescer {
+0%, 100% {
+transform: translateY(0);
+}
+50% {
+transform: translateY(-15px);
+  }
+}
+
+/* Rodapé */
+footer {
+background-color: rgb(72,61,139,0.4);
+color: white;
+padding: 15px;
+margin-top: 20px;
+}
+
+#girando {
+height: auto;
+width: 150px;
+animation: girarXicara 5s linear infinite; 
+display: block;
+margin: 10px auto;
+}
+
+
+@keyframes girarXicara {
+from {
+transform: rotate(360deg);
+}
+to {
+transform: rotate(0deg);
+}
+}
+
+.botao {
+display: inline-block;
+margin-top: 10px;
+padding: 15px 25px;
+border-width: 1px;
+border-color: black;
+border-style: solid;
+box-shadow: 3px 3px 4px black;
+border-radius: 30px;
+background-color: white;
+color: black;
+text-decoration: none;
+font-family: "Cinzel", serif;
+font-optical-sizing: auto;
+font-weight: 700;
+font-style: normal;
+text-shadow: none;
+font-size: 22px;
+}
+
+.botao:hover {
+  background-color:#d3d3d3;
+  cursor: pointer;}

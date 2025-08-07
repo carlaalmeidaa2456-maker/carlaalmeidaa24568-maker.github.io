@@ -1,0 +1,121 @@
+body {
+font-family: "EB Garamond", serif;
+font-optical-sizing: auto;
+font-weight:500;
+font-style: normal;
+font-size: 25px;
+text-shadow: 2px 3px 3px #000000;
+background-color: black;
+color: white;
+}
+
+
+h1 {
+font-family: "Cinzel", serif;
+font-optical-sizing: auto;
+font-weight: 500;
+font-style: normal;
+}
+
+
+h2 {font-family: "Cinzel", serif;
+font-optical-sizing: auto;
+font-weight: 500;
+font-style: normal;
+}
+
+
+div.texto.espelho {
+background-image: url('espelhogrande.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+padding: 40px;
+margin: 20px auto;
+width: 90%;
+border-radius: 5px;
+}
+
+div.texto.toca
+{background-image: url('tocadocoelho.png');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+padding: 40px;
+width: 90%;
+border-radius: 5px;
+margin-top: -5px;
+margin: 0;
+min-height: 150vh; 
+
+}
+
+button { 
+display: inline-block;
+margin-top: 50px;
+padding: 15px 25px;
+border-width: 1px;
+border-color: black;
+border-style: solid;
+box-shadow: 3px 3px 4px black;
+border-radius: 30px;
+background-color: white;
+color: black;
+text-decoration: none;
+font-family: "Cinzel", serif;
+font-optical-sizing: auto;
+font-weight: 700;
+font-style: normal;
+text-shadow: none;
+font-size: 22px;
+}
+
+button:hover {
+  background-color:#d3d3d3;
+  cursor: pointer;
+}
+
+#botaoRecuar {
+display: inline-block;
+margin-top: 80px;
+padding: 15px 25px;
+border-width: 1px;
+border-color: black;
+border-style: solid;
+box-shadow: 3px 3px 4px black;
+border-radius: 30px;
+background-color: white;
+color: black;
+text-decoration: none;
+font-family: "Cinzel", serif;
+font-optical-sizing: auto;
+font-weight: 700;
+font-style: normal;
+text-shadow: none;
+font-size: 22px;
+}
+
+#botaoRecuar:hover {
+  background-color:#d3d3d3;
+  cursor: pointer;
+}
+
+/*botao queda*/
+#efeitoQueda {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100vw;
+height: 100vh;
+background-color: black;
+justify-content: center;
+align-items: center;
+z-index: 9999;
+}
+
+#efeitoQueda img {
+width: 100%;
+height: 100%;
+object-fit: cover; 
+}

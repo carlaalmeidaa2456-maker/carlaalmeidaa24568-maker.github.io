@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quem és tu?</title>
+   <link rel="stylesheet" href="páginaconselho.css">
+   
+   <link
+href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..
+800&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=EB+Garamo
+nd:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+   <h1>Não se preocupe com o Caos</h1>
+   <p>Fique a vontade e escolha a comida que desejar</p>
+   
+   <div id="botao-voltar">
+   <a href="Página2.html" id="botao">Voltar</a>
+   </div>
+   
+  <div class="lista">
+    <!--Coluna Esquerda-->
+    <ul class="colunaEsquerda">
+  <!--Ativa funcao mostrarfrase-->
+  <li class="coluna-esquerda"><button onclick="mostrarFrase('possividade')">Biscoito de possividade</button></li>
+  
+  <li class="coluna-esquerda"><button onclick="mostrarFrase('eternidade')">Torta de eternidade</button></li>
+  
+  <li class="coluna-esquerda"><button onclick="mostrarFrase('voador')">Café Voador</button></li>
+  
+  <li class="coluna-esquerda"><button onclick="mostrarFrase('estilosa')">Chá de amora estilosa</button></li>
+  
+  <li class="coluna-esquerda"><button onclick="mostrarFrase('pao')">Pão de espera com recheio de escolha</button></li>
+  </ul> 
+  
+  
+  </ul> 
+  
+  
+  <!--Coluna Direita-->
+  <ul class= "colunaDireita">
+  <li class="coluna-direita"><button onclick="mostrarFrase('franqueza')">Água saborizada de franqueza</button></li>
+  
+  <li class="coluna-direita"><button onclick="mostrarFrase('segredo')">Chá de erva segredosa</button></li>
+  
+  <li class="coluna-direita"><button onclick="mostrarFrase('sonho')">Bolo de chocolate e pedaços de sonhos</button></li>
+  
+  <li class="coluna-direita"><button onclick="mostrarFrase('direcao')">Suco crocante sem direção</button></li>
+  
+  <li class="coluna-direita"><button onclick="mostrarFrase('loucura')">Biscoito de creme salpicado de loucura </button></li>
+  </ul>
+  </div>
+
+
+<!-- Lugar onde a frase vai aparecer -->
+<div class="caixa-frases" id="frase-exibida"></div>
+
+<!--codigo javascript-->
+<script>
+  const frases = {
+    possividade: "'A única forma de chegar ao impossível é acreditar que é possível.'",
+    
+    eternidade: "'— Quanto tempo dura o eterno? — Perguntou Alice. O Coelho respondeu: — Ás vezes apenas um segundo’",
+    
+    voador: "'Espere, tome com moderação! Ah... você já tomou a xícara inteira? É que uma lontra, um velho amigo meu, tomou... han... quantas xícaras mesmo? Ah, sim, uma xícara pela metade! Ele voou tão alto que o perdi de vista. Já se fazem duas semanas que eu não o vejo...’",
+    
+   pao: "‘Você não deve viver a vida como outras pessoas esperam que você viva; tem que ser sua escolha, pois quando estiver lutando, você estará sozinho...’",
+    
+    estilosa: "‘A vida é um jogo, mas não se esqueça de jogar com estilo.’",
+    
+    loucura: "‘Se estás aqui, você está louco, louquinho! Mas vou te contar um segredo: As melhores pessoas são assim.’",
+    
+    franqueza: "‘Não, não. Você deveria parar de só pedir conselhos, seria melhor se começasse a seguí-los’",
+    
+    segredo: "‘O segredo, querido Viajante, é rodear-se de pessoas que te façam sorrir o coração. É então, e só então, que você estará no País das Maravilhas.’",
+    
+    sonho: "‘Nós nunca descobriremos o que vem depois da escolha, se não tomarmos uma decisão. Entenda os seus medos, mas jamais deixe que eles sufoquem os seus sonhos.’",
+    
+    direcao: "‘Se você não sabe para onde está indo, qualquer caminho serve.’",
+    
+  };
+
+  function mostrarFrase(tipo) {
+    const frase = frases[tipo]; // aciona a frase correspondente
+    document.getElementById("frase-exibida").textContent = frase;
+  }
+</script>
+  
+</body>
+
+</html>

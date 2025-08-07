@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="páginahistória.css">
+  
+   <link
+href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..
+800&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=EB+Garamo
+nd:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+
+  <title>Quem és tu?</title>
+</head>
+<body>
+
+  <h1>Para onde o País das Maravilhas te levará?</h1>
+  
+  <p id="paragrafo">Clique no botão "Viver uma história" e descubra</p>
+  
+     <div id="botao-voltar">
+   <a href="Página2.html">Voltar</a>
+   </div>
+  
+  <!--Onde a frase aparecerá-->
+  <div id="retangulo-historia">
+  <p id="historia"></p>
+   </div>
+   
+   <div id="botao-historia">
+  <button onclick="mostrarHistoria()">Viver uma história</button>
+   </div>
+   
+  <script>
+    // Histórias
+    const historia= [
+      "#1 Sala de Quadros \n Você está numa sala grande, quase infinita. As paredes se erguem sem padrões: algumas são baixas, altas, tortas, retas, fixadas no teto e não no chão. Porém, todas elas estão cheias de quadros do início ao fim. Aquele lugar te soa estranhamente… íntimo, não se sente deslocado ali. \n Por curiosidade, seus pés te levam até a parede mais próxima, e, para sua surpresa, reconhece o que está pintado: são memórias. Mas não qualquer uma, são as suas. Cada centímetro daquele lugar guarda suas recordações penduradas em molduras.Sem ao menos perceber, tomou a decisão de explorar a sala com calma; um pequeno sorriso surge no rosto ao rever uma lembrança alegre, as sobrancelhas se franzem diante de uma memória já esquecida por você. \n Até que um quadro escondido, sufocado por outros, quase passa despercebido. No entanto, a moldura gasta e rachada parece pedir sua atenção. Seus olhos se fixam no rosto pintado ali, há um susto quando finalmente reconhece a imagem: É o retrato de alguém que você muito amou, mas há tempos se foi de sua vida. E então… quem você vê?",
+      
+      "#3 Espelho \n Estava escuro demais. Não havia mobília, pessoas, nada. À poucos passos de você repousava um grande espelho, a moldura dourada já gasta, o vidro limpo esperando para refletir algo. Parecia repousado em serenidade e mistério. Apesar da escuridão que te cercava, você via nitidamente aquele objeto esquecido sala, repousado com serenidade e mistério. \n Um, dois, três passos mais perto, até que… não vê. Sim, seu corpo está de frente para ele, mas… você não vê seu rosto, nem suas roupas. O que está refletido ali são fragmentos de você. Lágrimas que nunca caíram, risos sufocados… tudo. Está ali, diante de você. Está ali o que tanto se esforçou pra esconder. É tão assustador assim o que você tanto evitar ver?.",
+      
+      "#4 Encontro com o Tempo \n É difícil dizer como, mas ele estava ali. O maior vilão, aquele que podia acabar com todas as alegrias e tristezas: o Tempo. Ele parecia menor do que você esperava. Pela estatura, poderia se parecer com uma crianca, mas sua testa franzida e olhar calmo se assemelhava a de um velho sábio. Sua língua coçou para perguntar, para afrontar. Claro que queria questionar. É claro que tinha que dizer, colocar para fora as frustrações. Afinal, ele é o ladrão, não é? Roubou tudo o que te restou, levou para longe o que amava. \n Tempo percebe seu olhar, ouve suas ofensas sem que ao menos você abra sua boca. Mas então… ele não rebate. Não quer discutir. Seus lábios se entreabrem, sussurram como se fizesse uma prece antiga: ‘Só peço para que não se esqueça que antes de tirar, eu dou. Dou tempo para abraçar, para sorrir, para viver. Lembre-se de viver de vez em quando, e não só quando já estou à porta.’",
+      
+      "#2 Corredor de portas \n É um lugar, no mínimo, curioso.Há portas dos mais diversos tamanhos, formatos e cores nos dois lados do corredor. Você percebe que, acima de cada uma, há uma pequena plaquinha de metal enferrujado, todas começando com a mesma frase: “E se…” \n A curiosidade que corre por suas veias te faz avançar, apreensivamente, por aquele lugar. Uma porta vermelha, à sua esquerda, diz: “E se eu tivesse dito sim?”À sua direita, uma porta redonda pergunta: “E se eu tivesse ficado?”Uma quadrada questiona: “E se eu tivesse esperado?” \n Seu peito se aperta. A mente se permite ser tomada por esses questionamentos. \n No fim do corredor, uma grande porta entreaberta te encara.Ela se destaca ali — como se sussurrasse um convite gentil.Diferente das outras, a placa que paira acima dela é dourada, com os dizeres: “Presente.” \n Você para.Desvia o olhar. Até que decide entrar por uma daquelas portas de placa enferrujada, ansioso para saber a resposta de tantos “e se”. Então gira a maçaneta. \n O ar parece escasso. O mundo do outro lado é estranho e familiar ao mesmo tempo. Lá está você, vivendo o que deixou para trás. É como assistir à própria vida de fora — um filme cujo final jamais verá. \n Seus pés tentam te levar até lá, mas não encontram nada para pisar. O chão não existe ali. Há um abismo escuro que te separa daquela exibição de si mesmo. Pisar ali seria cair para sempre no vazio. \n A porta da placa dourada parece se afastar a cada “E se” que suas mãos abrem. \n Até que, enfim, você se rende. Se direciona para o Presente. O medo cruza seus pensamentos ao olhar para o chão... Mas então percebe: ele é sólido. É real. Vivenciável. \n Não carrega as incertezas das hipóteses; mas sim, firmeza e esperança.",
+    ];
+
+    function mostrarHistoria() {
+      const indice = Math.floor(Math.random() * historia.length);
+      const elemento = document.getElementById('historia');
+      elemento.style.opacity = 0;
+      setTimeout(() => {
+        elemento.textContent = historia[indice];
+        elemento.style.opacity = 1;
+      }, 300);
+    }
+  </script>
+  
+  
+  
+  
+  
+  
+</body>
+
+</html>
